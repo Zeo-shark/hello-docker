@@ -60,8 +60,4 @@ You should see your custom webpage!
 
 ---
 
-##  Walkthrough
 
-A full walkthrough is available on my [Medium article](https://medium.com/@YOUR-MEDIUM-HERE/docker-web-app-project-walkthrough-HERE).
-
----
